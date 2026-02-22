@@ -1,0 +1,6 @@
+services:
+  age-encrypt:
+    build: .
+    ports:
+      - "4285:8000"
+    restart: unless-stopped
